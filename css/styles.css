@@ -630,9 +630,16 @@ img {
   align-items: stretch;
 }
 
+.products-list > li {
+  display: flex;
+  min-width: 0;
+}
+
 .product {
   display: flex;
   flex-direction: column;
+  flex: 1;
+  min-width: 0;
 }
 
 .product-img-link {
